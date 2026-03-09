@@ -1,6 +1,6 @@
 # Copy this file to terraform.tfvars for local runs.
 # For Terraform Cloud, set these as workspace Terraform variables.
-project_id  = "your-gcp-project-id"
+project_id  = "project-3a74fae9-7db1-43b2-b32"
 region      = "us-central1"
 zone        = "us-central1-a"
 name_prefix = "simple"
